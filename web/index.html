@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kanha.ai – Gita Inspired Guidance</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      padding: 20px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    h1 {
+      text-align: center;
+      color: #444;
+    }
+
+    #chat {
+      background: white;
+      border: 1px solid #ddd;
+      padding: 15px;
+      border-radius: 10px;
+      height: 400px;
+      overflow-y: auto;
+      margin-bottom: 20px;
+    }
+
+    .msg-user, .msg-kanha {
+      margin: 10px 0;
+    }
+
+    .bubble {
+      padding: 10px 15px;
+      border-radius: 10px;
+      display: inline-block;
+      max-width: 80%;
+    }
+
+    .msg-user .bubble {
+      background: #d3eaff;
+      float: right;
+      text-align: left;
+    }
+
+    .msg-kanha .bubble {
+      background: #e9f5e1;
+      float: left;
+      text-align: left;
+    }
+
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      resize: none;
+      height: 70px;
+      font-size: 14px;
+    }
+
+    button {
+      margin-top: 10px;
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      background: #4caf50;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🙏 Kanha.ai</h1>
+  <p style="text-align:center; color:#666;">
+    Share what’s on your mind. Kanha.ai will respond with Gita-inspired wisdom.
+  </p>
+
+  <div id="chat"></div>
+
+  <textarea id="input" placeholder="Type your thoughts here..."></textarea>
+  <button id="sendBtn">Send to Kanha</button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
